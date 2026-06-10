@@ -1,0 +1,29 @@
+=========================================
+       SERVER HEALTH CHECK REPORT        
+=========================================
+Date & Time: Wed Jun 10 08:25:01 UTC 2026
+Hostname: ip-172-31-12-74
+-----------------------------------------
+
+📊 CPU USAGE:
+   CPU Used: 0.0%
+
+💾 MEMORY USAGE:
+   Total: 954Mi | Used: 357Mi | Free: 251Mi | Usage: 37.42%
+
+💿 DISK USAGE:
+   Total: 6.8G | Used: 1.9G | Free: 4.9G | Usage: 27%
+
+⏱️  SYSTEM UPTIME:
+   up 33 minutes
+
+🔥 TOP 5 PROCESSES BY CPU:
+   /sbin/init           CPU: 0.1%
+   /snap/snapd/current/usr/lib/snapd/snapd CPU: 0.0%
+   /snap/amazon-ssm-agent/13009/amazon-ssm-agent CPU: 0.0%
+   /usr/lib/systemd/systemd-journald CPU: 0.0%
+   sshd:                CPU: 0.0%
+
+=========================================
+         HEALTH CHECK COMPLETE           
+=========================================
